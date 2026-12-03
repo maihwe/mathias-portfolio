@@ -1,0 +1,7 @@
+# Local editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Separate résumé review copy
+/assets/documents/mathias-developer-resume.pdf

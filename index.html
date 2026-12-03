@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ihwe Ade Mathias, a software engineering fellow working with Go, Python, PostgreSQL, and the web. Explore his projects, experience, and résumé.">
+  <title>Ihwe Ade Mathias | Developer Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link button button-primary" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="#home">Ihwe Mathias</a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-controls="site-navigation" aria-expanded="false" hidden>
+        <span class="menu-icon" aria-hidden="true"></span>
+        Menu
+      </button>
+      <nav class="site-nav" id="site-navigation" aria-label="Main">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="container hero" id="home" aria-labelledby="home-heading">
+      <div>
+        <h1 id="home-heading" tabindex="-1">Ihwe Ade Mathias</h1>
+        <p class="hero-role">Software Engineering Fellow at Learn2Earn</p>
+        <p class="hero-intro">I build command-line tools and web applications, with a focus on Go backends and an interest in AI engineering.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">View projects</a>
+          <a class="button button-secondary" href="assets/documents/mathias-cv.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="profile-links">
+          <a href="https://github.com/maihwe">GitHub</a>
+          <a href="https://www.linkedin.com/in/matthias-ihwe-11a681320/">LinkedIn</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <img src="assets/images/profile.jpg" alt="Portrait of Ihwe Ade Mathias" width="805" height="1080" fetchpriority="high">
+      </figure>
+    </section>
+
+    <section class="container section section-split" id="about" aria-labelledby="about-heading">
+      <h2 id="about-heading" tabindex="-1">About me</h2>
+      <div class="prose">
+        <p>I came to software development from community health and IT support training. Working with patient records taught me to document carefully, and learning to troubleshoot systems drew me toward understanding how software works.</p>
+        <p>At Learn2Earn I’ve built command-line utilities and practiced Git workflows with peers. Building projects with Go and PostgreSQL has sparked my interest in how APIs and databases work together. I want to deepen my backend skills and explore how to integrate AI into applications.</p>
+      </div>
+    </section>
+
+    <section class="container section" id="skills" aria-labelledby="skills-heading">
+      <h2 class="section-title" id="skills-heading" tabindex="-1">Technical skills</h2>
+      <ul class="skills-grid" role="list">
+        <li class="skill-card">
+          <h3>Programming languages</h3>
+          <ul class="tags" role="list">
+            <li>Go</li>
+            <li>Python</li>
+            <li>JavaScript (foundational)</li>
+            <li>Bash</li>
+          </ul>
+        </li>
+        <li class="skill-card">
+          <h3>Frontend development</h3>
+          <ul class="tags" role="list">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>Responsive web design</li>
+          </ul>
+        </li>
+        <li class="skill-card">
+          <h3>Backend development</h3>
+          <ul class="tags" role="list">
+            <li>REST APIs</li>
+            <li>HTTP</li>
+            <li>JSON</li>
+          </ul>
+        </li>
+        <li class="skill-card">
+          <h3>Database management</h3>
+          <ul class="tags" role="list">
+            <li>PostgreSQL</li>
+            <li>SQL</li>
+          </ul>
+        </li>
+        <li class="skill-card">
+          <h3>Development tools</h3>
+          <ul class="tags" role="list">
+            <li>Git</li>
+            <li>GitHub</li>
+            <li>Linux</li>
+            <li>VS Code</li>
+          </ul>
+        </li>
+        <li class="skill-card">
+          <h3>DevOps foundations</h3>
+          <ul class="tags" role="list">
+            <li>Docker</li>
+            <li>CI with GitHub Actions</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <section class="container section" id="projects" aria-labelledby="projects-heading">
+      <h2 class="section-title" id="projects-heading" tabindex="-1">Selected projects</h2>
+      <div class="projects-grid">
+        <article class="project-card" aria-labelledby="financial-tracker-heading">
+          <figure class="project-preview">
+            <figcaption>Balance calculation</figcaption>
+            <pre><code>  Total income
+− Total expenses
+= Current balance</code></pre>
+          </figure>
+          <div class="project-content">
+            <div>
+              <h3 id="financial-tracker-heading">Financial Tracker</h3>
+              <p class="project-type">Personal project</p>
+            </div>
+            <p>A web app that brings income, expenses, and account balance together so users can track where their money goes.</p>
+            <ul class="project-features">
+              <li>Add, edit, and categorize transactions.</li>
+              <li>Calculate totals and store transaction history in PostgreSQL.</li>
+            </ul>
+            <ul class="tags" role="list">
+              <li>Go</li>
+              <li>PostgreSQL</li>
+              <li>JavaScript</li>
+            </ul>
+            <a class="project-link" href="https://github.com/maihwe/Financial-tracker" aria-label="View repository for Financial Tracker on GitHub">View repository</a>
+          </div>
+        </article>
+
+        <article class="project-card" aria-labelledby="ecommerce-heading">
+          <figure class="project-preview">
+            <figcaption>Storefront flow</figcaption>
+            <pre><code>GET /shop
+
+Catalog → Cart → Checkout</code></pre>
+          </figure>
+          <div class="project-content">
+            <div>
+              <h3 id="ecommerce-heading">E-Commerce Backend</h3>
+              <p class="project-type">Personal project</p>
+            </div>
+            <p>A marketplace API and storefront for managing the path from product listings to orders and fulfilment.</p>
+            <ul class="project-features">
+              <li>Browse products, manage a cart, and track orders.</li>
+              <li>Manage seller inventory and connect checkout to Paystack.</li>
+            </ul>
+            <ul class="tags" role="list">
+              <li>Go</li>
+              <li>PostgreSQL</li>
+              <li>REST</li>
+              <li>Docker</li>
+            </ul>
+            <a class="project-link" href="https://github.com/maihwe/E-Commerce-Backend" aria-label="View repository for E-Commerce Backend on GitHub">View repository</a>
+          </div>
+        </article>
+
+        <article class="project-card" aria-labelledby="mystery-island-heading">
+          <figure class="project-preview">
+            <figcaption>Terminal commands</figcaption>
+            <pre><code>&gt; go north
+&gt; take rope
+&gt; inventory</code></pre>
+          </figure>
+          <div class="project-content">
+            <div>
+              <h3 id="mystery-island-heading">Mystery Island</h3>
+              <p class="project-type">Personal project</p>
+            </div>
+            <p>A Python terminal adventure that turns inventory, puzzles, and limited energy into a race to restore a lighthouse beacon.</p>
+            <ul class="project-features">
+              <li>Explore five locations and collect tools to unlock the route.</li>
+              <li>Test game rules and command handling with automated tests.</li>
+            </ul>
+            <ul class="tags" role="list">
+              <li>Python</li>
+              <li>CLI</li>
+              <li>unittest</li>
+            </ul>
+            <a class="project-link" href="https://github.com/maihwe/mystery-island" aria-label="View repository for Mystery Island on GitHub">View repository</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="container section section-split" id="experience" aria-labelledby="experience-heading">
+      <h2 id="experience-heading" tabindex="-1">Experience</h2>
+      <ul class="timeline" role="list">
+        <li>
+          <div>
+            <h3>Software Engineering Fellow</h3>
+            <p>Learn2Earn · Piscine-Go &amp; Core Track</p>
+            <p class="entry-description">Built command-line utilities in Go and Bash on Linux. Practiced branching and peer code review using Git and GitHub.</p>
+          </div>
+          <time class="date" datetime="2026">2026</time>
+        </li>
+        <li>
+          <div>
+            <h3>Community Health Practitioner</h3>
+            <p>Healthcare support · Benue State, Nigeria</p>
+            <p class="entry-description">Maintained patient records and monitoring logs and worked with medical staff on follow-up care and community health education.</p>
+          </div>
+          <span class="date">2017–2023</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="container section section-split" id="education" aria-labelledby="education-heading">
+      <h2 id="education-heading" tabindex="-1">Education</h2>
+      <ul class="timeline" role="list">
+        <li>
+          <div>
+            <h3>West African Senior School Certificate</h3>
+            <p>Methodist High School, Adum West</p>
+          </div>
+          <time class="date" datetime="2019">2019</time>
+        </li>
+        <li>
+          <div>
+            <h3>National Diploma in Community Health</h3>
+            <p>Benue State School of Health Technology, Agasha</p>
+          </div>
+          <time class="date" datetime="2016">2016</time>
+        </li>
+        <li>
+          <div>
+            <h3>Diploma in Computer</h3>
+            <p>Joy Computer, Otukpo</p>
+          </div>
+          <time class="date" datetime="2010">2010</time>
+        </li>
+      </ul>
+    </section>
+
+    <section class="container section section-split" id="certifications" aria-labelledby="certifications-heading">
+      <h2 id="certifications-heading" tabindex="-1">Certifications</h2>
+      <ul class="credentials" role="list">
+        <li>
+          <h3>Google AI Essentials</h3>
+          <p>Google</p>
+        </li>
+        <li>
+          <h3>Technical Support Fundamentals</h3>
+          <p>Google · IT Support coursework</p>
+        </li>
+        <li>
+          <h3>The Bits and Bytes of Computer Networking</h3>
+          <p>Google · IT Support coursework</p>
+        </li>
+        <li>
+          <h3>Operating Systems and You: Becoming a Power User</h3>
+          <p>Google · IT Support coursework</p>
+        </li>
+        <li>
+          <h3>System Administration and IT Infrastructure Services</h3>
+          <p>Google · IT Support coursework</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="container section" id="resume" aria-labelledby="resume-heading">
+      <div class="resume-panel">
+        <div>
+          <h2 id="resume-heading">Résumé</h2>
+          <p>PDF</p>
+        </div>
+        <a class="button button-secondary" href="assets/documents/mathias-cv.pdf" download>Download CV <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section class="container section section-split" id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading" tabindex="-1">Contact</h2>
+      <ul class="contact-list" role="list">
+        <li><span class="contact-label">Email</span><a href="mailto:ihwemathias@gmail.com">ihwemathias@gmail.com</a></li>
+        <li><span class="contact-label">Phone</span><a href="tel:+2348030506404">+234 803 050 6404</a></li>
+        <li><span class="contact-label">GitHub</span><a href="https://github.com/maihwe">maihwe</a></li>
+        <li><span class="contact-label">LinkedIn</span><a href="https://www.linkedin.com/in/matthias-ihwe-11a681320/">Ihwe Ade Mathias</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Ihwe Ade Mathias</p>
+    </div>
+  </footer>
+</body>
+</html>
